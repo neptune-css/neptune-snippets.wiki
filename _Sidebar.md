@@ -1,6 +1,8 @@
+- [Imports](https://github.com/neptune-css/neptune-snippets/wiki/Import-Neptune)
 - [Badges](https://github.com/neptune-css/neptune-snippets/wiki/Badges)
 - [Bottons](https://github.com/neptune-css/neptune-snippets/wiki/Buttons)
 - [Links](https://github.com/neptune-css/neptune-snippets/wiki/Links)
 - [Progress bars](https://github.com/neptune-css/neptune-snippets/wiki/Progress-bars)
 - [Spinner](https://github.com/neptune-css/neptune-snippets/wiki/Spinner)
 - [Toasts](https://github.com/neptune-css/neptune-snippets/wiki/Toasts)
+- [JavaScript Snippets](https://github.com/neptune-css/neptune-snippets/wiki/JavaScript-Snippets)
