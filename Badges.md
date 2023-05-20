@@ -1,4 +1,3 @@
-# Badges
 
 ```
 neptune-badge
